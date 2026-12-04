@@ -1,0 +1,20 @@
+{
+  "name": "tqdm_loggable",
+  "package": "tqdm-loggable",
+  "version": "1.0.0",
+  "title": "مكتبة tqdm_loggable — مكتبة tqdm_loggable للغة APL للغة APL",
+  "description": "مكتبة tqdm_loggable للغة APL. كلمات عربية للغة APL تلف حزمة tqdm_loggable.",
+  "entry": "tqdm_loggable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tqdm-loggable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tqdm_loggable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tqdm_loggable"
+}
